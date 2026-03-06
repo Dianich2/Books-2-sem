@@ -1,0 +1,7 @@
+C:\ФИТ\Учебники\2сем\Практика лето 2024\Practice BSTU 2024\Practice BSTU 2024\bin\Debug\Practice BSTU 2024.exe.config
+C:\ФИТ\Учебники\2сем\Практика лето 2024\Practice BSTU 2024\Practice BSTU 2024\bin\Debug\Practice BSTU 2024.exe
+C:\ФИТ\Учебники\2сем\Практика лето 2024\Practice BSTU 2024\Practice BSTU 2024\bin\Debug\Practice BSTU 2024.pdb
+C:\ФИТ\Учебники\2сем\Практика лето 2024\Practice BSTU 2024\Practice BSTU 2024\obj\Debug\Practice BSTU 2024.csproj.AssemblyReference.cache
+C:\ФИТ\Учебники\2сем\Практика лето 2024\Practice BSTU 2024\Practice BSTU 2024\obj\Debug\Practice BSTU 2024.csproj.CoreCompileInputs.cache
+C:\ФИТ\Учебники\2сем\Практика лето 2024\Practice BSTU 2024\Practice BSTU 2024\obj\Debug\Practice BSTU 2024.exe
+C:\ФИТ\Учебники\2сем\Практика лето 2024\Practice BSTU 2024\Practice BSTU 2024\obj\Debug\Practice BSTU 2024.pdb

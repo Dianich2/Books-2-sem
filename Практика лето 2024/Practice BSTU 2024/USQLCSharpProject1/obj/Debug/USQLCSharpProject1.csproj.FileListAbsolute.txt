@@ -1,0 +1,13 @@
+C:\ФИТ\Учебники\2сем\Практика лето 2024\Practice BSTU 2024\USQLCSharpProject1\bin\Debug\USQLCSharpProject1.dll
+C:\ФИТ\Учебники\2сем\Практика лето 2024\Practice BSTU 2024\USQLCSharpProject1\bin\Debug\USQLCSharpProject1.pdb
+C:\ФИТ\Учебники\2сем\Практика лето 2024\Practice BSTU 2024\USQLCSharpProject1\bin\Debug\Microsoft.Analytics.Interfaces.dll
+C:\ФИТ\Учебники\2сем\Практика лето 2024\Practice BSTU 2024\USQLCSharpProject1\bin\Debug\Microsoft.Analytics.Interfaces.Streaming.dll
+C:\ФИТ\Учебники\2сем\Практика лето 2024\Practice BSTU 2024\USQLCSharpProject1\bin\Debug\Microsoft.Analytics.Types.dll
+C:\ФИТ\Учебники\2сем\Практика лето 2024\Practice BSTU 2024\USQLCSharpProject1\bin\Debug\Practice BSTU 2024.exe
+C:\ФИТ\Учебники\2сем\Практика лето 2024\Practice BSTU 2024\USQLCSharpProject1\bin\Debug\Practice BSTU 2024.pdb
+C:\ФИТ\Учебники\2сем\Практика лето 2024\Practice BSTU 2024\USQLCSharpProject1\bin\Debug\Practice BSTU 2024.exe.config
+C:\ФИТ\Учебники\2сем\Практика лето 2024\Practice BSTU 2024\USQLCSharpProject1\obj\Debug\USQLCSharpProject1.csproj.AssemblyReference.cache
+C:\ФИТ\Учебники\2сем\Практика лето 2024\Practice BSTU 2024\USQLCSharpProject1\obj\Debug\USQLCSharpProject1.csproj.CoreCompileInputs.cache
+C:\ФИТ\Учебники\2сем\Практика лето 2024\Practice BSTU 2024\USQLCSharpProject1\obj\Debug\USQLCSha.07429CB4.Up2Date
+C:\ФИТ\Учебники\2сем\Практика лето 2024\Practice BSTU 2024\USQLCSharpProject1\obj\Debug\USQLCSharpProject1.dll
+C:\ФИТ\Учебники\2сем\Практика лето 2024\Practice BSTU 2024\USQLCSharpProject1\obj\Debug\USQLCSharpProject1.pdb
